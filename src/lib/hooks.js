@@ -10,7 +10,6 @@ export function useRect() {
     if (!node) return;
     const measure = () => {
       const r = node.getBoundingClientRect();
-      const docEl = document.documentElement;
       setRect({
         top: r.top + window.scrollY,
         bottom: r.bottom + window.scrollY,
