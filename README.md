@@ -1,7 +1,7 @@
 # showcase-an
 
 A smooth-scroll marketing site for the Lenis scroll library, built with React + Vite.
-
+- [Demo](https://showcase-an.vercel.app/)
 ## Tech
 
 - **React 18** + **React Router** — SPA routing
